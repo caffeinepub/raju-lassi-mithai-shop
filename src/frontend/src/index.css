@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,600;0,700;0,800;1,400&family=Figtree:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: 0.961 0.022 78;
+    --foreground: 0.3 0.042 50;
+    --card: 1 0 0;
+    --card-foreground: 0.3 0.042 50;
+    --popover: 1 0 0;
+    --popover-foreground: 0.3 0.042 50;
+    --primary: 0.603 0.137 46;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.92 0.025 78;
+    --secondary-foreground: 0.42 0.072 47;
+    --muted: 0.92 0.02 78;
+    --muted-foreground: 0.55 0.055 50;
+    --accent: 0.73 0.14 73;
+    --accent-foreground: 0.2 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+    --border: 0.901 0.02 78;
+    --input: 0.901 0.02 78;
+    --ring: 0.603 0.137 46;
+    --chart-1: 0.603 0.137 46;
+    --chart-2: 0.73 0.14 73;
+    --chart-3: 0.42 0.072 47;
+    --chart-4: 0.7 0.12 57;
+    --chart-5: 0.87 0.05 79;
+    --sidebar: 0.42 0.072 47;
+    --sidebar-foreground: 1 0 0;
+    --sidebar-primary: 0.73 0.14 73;
+    --sidebar-primary-foreground: 0.2 0 0;
+    --sidebar-accent: 0.35 0.06 47;
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.35 0.06 47;
+    --sidebar-ring: 0.603 0.137 46;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
